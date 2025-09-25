@@ -13,7 +13,7 @@
 
 ### 2. Клонируйте репозиторий
 Выполните команды в терминале:
-  - git clone https://github.com/Mutanterf/HR-Project.git
+  - git clone [(https://github.com/Nurikshuu/hr_project.git)]
   - cd HR-Project
 
 ---
